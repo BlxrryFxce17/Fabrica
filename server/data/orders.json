@@ -1,0 +1,26 @@
+[
+  {
+    "id": "PO-2026-001",
+    "buyerId": "buyer_retailhub",
+    "buyerName": "Urban Styles Boutique",
+    "buyerEmail": "buyer@retailhub.com",
+    "supplierId": "sup_globaltex",
+    "supplierName": "Global Textiles Ltd",
+    "supplierEmail": "supplier@globaltex.com",
+    "items": [
+      {
+        "productId": "prod_1",
+        "title": "Premium Organic Cotton Roll (200 TC)",
+        "quantity": 200,
+        "unitPrice": 120,
+        "color": "Natural White",
+        "totalPrice": 24000
+      }
+    ],
+    "totalAmount": 24000,
+    "orderType": "Bulk Commercial Order",
+    "shippingAddress": "101 Fashion St, Mumbai, MH 400001",
+    "status": "Preparing",
+    "createdAt": "2026-08-07T15:31:53.455Z"
+  }
+]

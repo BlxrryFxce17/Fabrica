@@ -1,0 +1,91 @@
+[
+  {
+    "id": "sup_globaltex",
+    "name": "Priya Sharma",
+    "email": "supplier@globaltex.com",
+    "password": "password123",
+    "role": "supplier",
+    "businessName": "Global Textiles Ltd",
+    "businessType": "Premium Fabric Manufacturer",
+    "contact": "+91 98765 11223",
+    "address": "Surat Textile Park, GJ, India",
+    "categories": [
+      "Fabrics",
+      "Yarns"
+    ],
+    "certifications": [
+      "GOTS Certified",
+      "ISO 9001"
+    ],
+    "minOrderQuantity": 50
+  },
+  {
+    "id": "sup_fashionretail",
+    "name": "James Morrison",
+    "email": "supplier@fashionretail.com",
+    "password": "password123",
+    "role": "supplier",
+    "businessName": "FashionRetail Co.",
+    "businessType": "Apparel Wholesaler",
+    "contact": "+91 98765 43210",
+    "address": "Tiruppur Apparel Hub, TN, India",
+    "categories": [
+      "Men's Wear",
+      "Women's Wear",
+      "Uniforms"
+    ],
+    "certifications": [
+      "Fair Trade Certified",
+      "Oeko-Tex Standard 100"
+    ],
+    "minOrderQuantity": 100
+  },
+  {
+    "id": "buyer_retailhub",
+    "name": "Alex Chen",
+    "email": "buyer@retailhub.com",
+    "password": "password123",
+    "role": "buyer",
+    "businessName": "Urban Styles Boutique",
+    "businessType": "Clothing Retail Chain",
+    "industry": "Fashion Retail",
+    "preferredCategories": [
+      "Men's Wear",
+      "Women's Wear",
+      "Accessories"
+    ],
+    "typicalQuantity": "100 - 500 units per order",
+    "budgetRange": "₹500 - ₹5,000 / unit"
+  },
+  {
+    "id": "admin_sys",
+    "name": "System Admin",
+    "email": "admin@Fabrica.com",
+    "password": "adminpassword",
+    "role": "admin",
+    "businessName": "Fabrica Platform"
+  },
+  {
+    "id": "id_1786054992633_w7hciuuxh",
+    "createdAt": "2026-08-06T22:23:12.633Z",
+    "name": "Akash",
+    "email": "akashvmsn@gmail.com",
+    "password": "12345678",
+    "role": "buyer",
+    "businessName": "Akash's Enterprise",
+    "businessType": "Fashion Brand",
+    "contact": "08073765031",
+    "address": "WHITESTONE VILLA, Door No. 4-132/1-1, Madoor, Kotekar",
+    "categories": [],
+    "preferredFabrics": [
+      "Organic Cotton",
+      "Selvedge Denim"
+    ],
+    "typicalQuantity": "100-500 meters",
+    "budgetRange": "$1,000 - $10,000",
+    "certifications": "",
+    "productionCapacity": "",
+    "bankDetails": "",
+    "updatedAt": "2026-08-06T22:31:22.843Z"
+  }
+]
