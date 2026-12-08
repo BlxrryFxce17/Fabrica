@@ -1,80 +1,53 @@
 <div align="center">
-  <h1>🏭 Fabrica</h1>
-  <p><strong>B2B Textile Marketplace & AI Sourcing</strong></p>
-  
-  [![Live Demo](https://img.shields.io/badge/Live_Demo-View_Now-emerald?style=for-the-badge&logo=vercel)](https://fabrica-roan.vercel.app/)
-  
-  
-  [![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)](https://reactjs.org/)
-  [![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
-  [![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-  [![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
-
+  <h1>Fabrica</h1>
+  <p>A B2B textile marketplace prototype for browsing fabrics, managing buyer and supplier workflows, and finding products with natural-language search.</p>
   <p>
-    Welcome to <b>Fabrica</b>, the premium B2B textile and fabric marketplace. Fabrica bridges the gap between global fabric distributors, textile mills, and business buyers by offering a state-of-the-art platform with AI-powered sourcing capabilities.
+    <a href="https://fabrica-roan.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Live Demo" /></a>
+    <a href="#getting-started"><img src="https://img.shields.io/badge/Getting_Started-1D4ED8?style=for-the-badge" alt="Getting Started" /></a>
+    <a href="https://fabrica-roan.vercel.app/api/health"><img src="https://img.shields.io/badge/API_Health-334155?style=for-the-badge" alt="API Health" /></a>
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/React-087EA4?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React" />
+    <img src="https://img.shields.io/badge/Vite-573DD1?style=for-the-badge&amp;logo=vite&amp;logoColor=white" alt="Vite" />
+    <img src="https://img.shields.io/badge/Tailwind_CSS-087F93?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
+    <img src="https://img.shields.io/badge/Express-30363D?style=for-the-badge&amp;logo=express&amp;logoColor=white" alt="Express" />
+    <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
+    <img src="https://img.shields.io/badge/Hugging_Face-C47F00?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face" />
   </p>
 </div>
 
 ---
 
-## 🚀 Live Demo
+## Features
 
-**Experience the platform live:** 👉 **[https://fabrica-roan.vercel.app/](https://fabrica-roan.vercel.app/)** 👈
+- Browse a seeded textile catalog and compare pricing, available quantities, and minimum order quantities.
+- Use the sourcing assistant to search for fabric in plain language. Results depend on the catalog and the configured Hugging Face service.
+- Explore buyer and supplier dashboards, catalog and order workflows, and light and dark themes.
+- Browse with animated product sections and a coverflow-style home page.
 
-## 🌟 Features
+## Getting Started
 
-- 🌍 **Global Textile Directory**: Instantly access and browse through a massive inventory of premium fabrics, including organic cotton, denim, silk, and activewear materials.
-- 🤖 **AI Sourcing Assistant**: Leverage our built-in intelligent AI chatbot to source materials using plain language. Simply ask for what you need, and the AI will find the exact matches in the database.
-- ✨ **Modern Animations**: An ultra-modern, hardware-accelerated user interface featuring spring physics, Apple-style scroll reveals, and a stunning 3D Coverflow hero section.
-- 📊 **Intelligent Dashboards**: Separate, dedicated experiences for both **Buyers** and **Suppliers**.
-- 🌓 **Dark/Light Mode**: Full support for system-preference-based and toggleable themes, utilizing beautiful glassmorphic elements to ensure everything stays legible and gorgeous.
-- 📦 **Live Inventory Tracking**: Direct distributor pricing with real-time stock levels and minimum order quantities (MOQ).
+Use Node.js and npm. From the repository root:
 
----
+```bash
+git clone https://github.com/BlxrryFxce17/Fabrica.git
+cd Fabrica
+npm install
+npm run dev
+```
 
-## 💻 Getting Started
+Open [http://localhost:3000](http://localhost:3000). The development script starts Vite and Express together; the client proxies `/api` to Express on port 5000 by default. A read-only [local health endpoint](http://localhost:5000/api/health) reports which datastore is running.
 
-### Prerequisites
-Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
+The dev server can fall back to a JSON-backed datastore when PostgreSQL is not connected. For the AI route, set your own server-side `HF_TOKEN` as needed; `HF_MODEL` can override the default. Keep provider credentials out of Git and out of Vite client variables.
 
-### Installation
+## Tech stack
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/BlxrryFxce17/Fabrica.git
-   cd Fabrica
-   ```
+- **Frontend:** React, Vite, Tailwind CSS, and Lucide icons.
+- **Backend:** Node.js and Express for authentication, products, orders, and sourcing.
+- **Data and inference:** PostgreSQL with a file-backed JSON fallback, plus Hugging Face inference.
 
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
+Run `npm run build` to create the Vite production bundle, or `npm run preview` to preview it locally. Fabrica was built for the B2B Marketplace Hackathon and is a prototype, not a production purchasing system.
 
-3. **Run the development server:**
-   Our project uses `concurrently` to run both the Vite client and the Express backend simultaneously.
-   ```bash
-   npm run dev
-   ```
+## License
 
-4. **Open in Browser:**
-   Navigate to `http://localhost:3000` to view the application locally.
-
----
-
-## 🛠 Tech Stack
-
-### Frontend
-- **Framework:** React + Vite
-- **Styling:** Tailwind CSS
-- **Icons:** Lucide React
-
-### Backend
-- **Environment:** Node.js
-- **Server:** Express
-- **Database:** Local JSON-backed persistence (with PostgreSQL fallbacks)
-- **AI Integration:** Hugging Face Open-Source Models via API
-
----
-
-## 📝 License
-This project was developed for the B2B Marketplace Hackathon. All rights reserved.
+All rights reserved.
